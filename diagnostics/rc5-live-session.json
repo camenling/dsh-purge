@@ -1,0 +1,38 @@
+{
+  "sessionTitle": "兼容性回归测试第一轮",
+  "system": [
+    {
+      "seq": 7,
+      "includesProcessedInject": true
+    }
+  ],
+  "calls": [
+    {
+      "seq": 26,
+      "hasTestCommand": true
+    }
+  ],
+  "results": [
+    {
+      "seq": 29,
+      "hasExpectedOutput": true
+    }
+  ],
+  "rewinds": [
+    {
+      "seq": 35,
+      "range": {
+        "op": "replace",
+        "startSeq": 24,
+        "endSeq": 32
+      }
+    }
+  ],
+  "errors": [],
+  "ui": {
+    "firstTurnPreserved": true,
+    "secondTurnHiddenAfterRewind": true,
+    "draftRestored": true,
+    "resumedResponse": "DSH_RESUME_03"
+  }
+}

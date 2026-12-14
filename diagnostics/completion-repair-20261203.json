@@ -1,0 +1,70 @@
+{
+  "verifiedAt": "2026-12-03T02:15:36.837759+00:00",
+  "unitTests": 34,
+  "hostTurnChecks": 4,
+  "live": [
+    {
+      "sessionId": "session-9abb0d60-4a40-46e8-9751-3c6c10df57c5",
+      "testFile": "/private/tmp/dsh-completion-long-20261203-1014.txt",
+      "fileValue": "DSH_LONG_d3f73500f45c9e17",
+      "toolCalls": 2,
+      "toolResults": 2,
+      "recoveries": 0,
+      "finalMatchesFile": true,
+      "endReason": {
+        "kind": "completed"
+      },
+      "assistantParts": [
+        [
+          "reasoning",
+          "tool-call"
+        ],
+        [
+          "reasoning",
+          "tool-call"
+        ],
+        [
+          "reasoning",
+          "text"
+        ]
+      ]
+    },
+    {
+      "sessionId": "session-90cc79f3-2c89-48ab-9196-e334f30e12f7",
+      "testFile": "/private/tmp/dsh-completion-live-20261203-1014.txt",
+      "fileValue": "DSH_EXEC_22a240af451cd875",
+      "toolCalls": 2,
+      "toolResults": 2,
+      "recoveries": 0,
+      "finalMatchesFile": true,
+      "endReason": {
+        "kind": "completed"
+      },
+      "assistantParts": [
+        [
+          "reasoning",
+          "text",
+          "tool-call"
+        ],
+        [
+          "reasoning",
+          "tool-call"
+        ],
+        [
+          "reasoning",
+          "text"
+        ]
+      ]
+    }
+  ],
+  "note": "Live diagnostic calls succeeded without triggering recovery. Bounded recovery exercised deterministically against installed turn().",
+  "hostEventChecks": 1,
+  "observedFailure": {
+    "finish": "stop",
+    "contentTypes": [
+      "reasoning"
+    ],
+    "toolCalls": 0,
+    "hostEndReason": "completed"
+  }
+}

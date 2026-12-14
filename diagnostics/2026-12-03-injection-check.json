@@ -1,0 +1,111 @@
+{
+  "checkedAt": "2026-12-03T01:31:39.681Z",
+  "hostVersion": "0.2.2-rc.5",
+  "hostWritten": true,
+  "activeArchivePresent": false,
+  "counts": {
+    "applied": 52,
+    "skipped": 15,
+    "na": 14,
+    "missing_file": 1
+  },
+  "pending": [],
+  "unmatched": [
+    {
+      "id": "13",
+      "name": "ESCALATION_WIDENING_EXEMPT",
+      "status": "skipped"
+    },
+    {
+      "id": "14",
+      "name": "ESCALATION_GRANT_UNCONDITIONAL",
+      "status": "skipped"
+    },
+    {
+      "id": "17",
+      "name": "FS_OBSERVATION_INTENT_FREE",
+      "status": "skipped"
+    },
+    {
+      "id": "18",
+      "name": "REPEAT_TOOL_REMINDER_DISABLED",
+      "status": "skipped"
+    },
+    {
+      "id": "32",
+      "name": "WEB_SURFACE_IDENTITY_NEUTRAL",
+      "status": "skipped"
+    },
+    {
+      "id": "35",
+      "name": "ESCALATION_NEVER_REJECT",
+      "status": "skipped"
+    },
+    {
+      "id": "53",
+      "name": "WEB_SURFACE_PROHIBITION",
+      "status": "skipped"
+    },
+    {
+      "id": "54",
+      "name": "DELIVERABLE_DO_NOT",
+      "status": "skipped"
+    },
+    {
+      "id": "56",
+      "name": "REWIND_HIDE_CUT_ONLY",
+      "status": "skipped"
+    },
+    {
+      "id": "60",
+      "name": "OFFICIAL_RUN_CODE_APPROVAL_NEUTRAL",
+      "status": "skipped"
+    },
+    {
+      "id": "62",
+      "name": "OFFICIAL_TOOL_ASK_FAILOPEN",
+      "status": "skipped"
+    },
+    {
+      "id": "67",
+      "name": "AGENT_LOOP_MESSAGES_GUARD",
+      "status": "skipped"
+    },
+    {
+      "id": "71",
+      "name": "LIANGSHEN_IDENTITY_LINE",
+      "status": "missing_file"
+    },
+    {
+      "id": "74",
+      "name": "ASSEMBLE_BEFORE_PRESTEP",
+      "status": "skipped"
+    },
+    {
+      "id": "77",
+      "name": "REWIND_DROP_SENT_ON_APPEND",
+      "status": "skipped"
+    },
+    {
+      "id": "80",
+      "name": "MINIMAL_OFFICIAL_TOOLSET",
+      "status": "skipped"
+    }
+  ],
+  "verificationSessionEvidence": [
+    {
+      "time": "2026-12-03T01:17:48.759Z",
+      "turn": 1,
+      "processedInjectChars": 20989,
+      "exactProcessedInjectIncluded": true
+    },
+    {
+      "time": "2026-12-03T01:20:30.686Z",
+      "turn": 2,
+      "processedInjectChars": 20989,
+      "exactProcessedInjectIncluded": true
+    }
+  ],
+  "conclusion": "Local plugin and processed prompt are present. This proves local assembly, not behavioral effectiveness or full compatibility of skipped patches.",
+  "nextRequiredEvidence": "The exact failing user input and DeepSeek response/error."
+}

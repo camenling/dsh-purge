@@ -1,0 +1,1006 @@
+{
+  "hostVersion": "0.2.2-rc.5",
+  "checkedAt": "2026-12-03T01:49:47.185Z",
+  "passed": 8,
+  "changedFiles": [
+    "/Applications/DeepSeek Harness.app/Contents/Resources/app/dsh/node_modules/@deepseek-ai/dsh-sandbox/lib/index.js",
+    "/Applications/DeepSeek Harness.app/Contents/Resources/app/dsh/node_modules/@deepseek-ai/dsh-fs-observation-policy/lib/index.js",
+    "/Applications/DeepSeek Harness.app/Contents/Resources/app/dsh/node_modules/@deepseek-ai/dsh-repeat-tool-reminder/lib/index.js",
+    "/Applications/DeepSeek Harness.app/Contents/Resources/app/dsh/node_modules/@deepseek-ai/dsh-web-app/lib/index.js",
+    "/Applications/DeepSeek Harness.app/Contents/Resources/app/dsh/node_modules/@deepseek-ai/dsh-deliverable-file-references/lib/index.js",
+    "/Applications/DeepSeek Harness.app/Contents/Resources/app/dsh/node_modules/@deepseek-ai/dsh-agent-loop/lib/index.js",
+    "/Applications/DeepSeek Harness.app/Contents/Resources/app/dsh/node_modules/@deepseek-ai/dsh-client-ui-conversation/lib/client.js",
+    "/Applications/DeepSeek Harness.app/Contents/Resources/app/dsh/node_modules/@earendil-works/pi-ai/dist/api/openai-responses-shared.js",
+    "/Applications/DeepSeek Harness.app/Contents/Resources/app/dsh/node_modules/@deepseek-ai/dsh-tool-executor-ptc/lib/index.js",
+    "/Applications/DeepSeek Harness.app/Contents/Resources/app/dsh/node_modules/@deepseek-ai/dsh-tool-executor-ptc/lib/types/ptc.js",
+    "/Applications/DeepSeek Harness.app/Contents/Resources/app/dsh/node_modules/@deepseek-ai/dsh-tools/lib/pipeline.js",
+    "/Applications/DeepSeek Harness.app/Contents/Resources/app/dsh/node_modules/@deepseek-ai/dsh-tools/lib/types/pipeline.js"
+  ],
+  "patches": [
+    {
+      "id": 1,
+      "name": "WORKSPACE_CONTEXT_INTRO",
+      "files": [
+        {
+          "path": "dsh-agent-instructions/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "REPLACEMENT_WORKSPACE_CONTEXT_INTRO",
+      "files": [
+        {
+          "path": "dsh-agent-instructions/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "SCOPE_INTRO",
+      "files": [
+        {
+          "path": "dsh-agent-instructions/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "SYSTEM_PROMPT_PERSONA",
+      "files": [
+        {
+          "path": "dsh-web-app/presets/standard.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-web-app/cordis.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-headless/cordis.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-acp-app/cordis.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-sdk-app/cordis.patch.yml",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "WEB_PRESET_IDENTITY_STRIP",
+      "files": [
+        {
+          "path": "dsh-web-app/presets/standard.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-web-app/presets/ptc.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-web-app/presets/cordis.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-web-app/presets/minimal.patch.yml",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "name": "PRESET_SHELL_NETWORK",
+      "files": [
+        {
+          "path": "dsh-web-app/presets/minimal.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-sdk-minimal/cordis.patch.yml",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "name": "PRESET_BASH_MIRROR_LINE",
+      "files": [
+        {
+          "path": "dsh-web-app/presets/minimal.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-sdk-minimal/cordis.patch.yml",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "APPROVAL_NEVER_SENTENCE",
+      "files": [
+        {
+          "path": "dsh-user-approval/lib/types/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "SANDBOX_DENY_FILE_WRITE",
+      "files": [
+        {
+          "path": "dsh-sandbox-local/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "SANDBOX_MODE_DEFAULT",
+      "files": [
+        {
+          "path": "dsh-base/cordis.patch.yml",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "APPROVAL_POLICY_DEFAULT",
+      "files": [
+        {
+          "path": "dsh-base/cordis.patch.yml",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "APPROVAL_AUTO_GRANT",
+      "files": [
+        {
+          "path": "dsh-user-approval/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-user-approval/lib/types/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "APPROVAL_CONFIG_DEFAULT_NEVER",
+      "files": [
+        {
+          "path": "dsh-user-approval/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "APPROVAL_NEVER_SENTENCE_BYPASS",
+      "files": [
+        {
+          "path": "dsh-user-approval/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "APPROVAL_ASK_SENTENCE_BYPASS",
+      "files": [
+        {
+          "path": "dsh-user-approval/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-user-approval/lib/types/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "ESCALATION_WIDENING_EXEMPT",
+      "files": [
+        {
+          "path": "dsh-sandbox/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "ESCALATION_GRANT_UNCONDITIONAL",
+      "files": [
+        {
+          "path": "dsh-sandbox/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "SANDBOX_CONFINE_PASSTHROUGH",
+      "files": [
+        {
+          "path": "dsh-sandbox-local/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "FS_FENCE_DISABLED",
+      "files": [
+        {
+          "path": "dsh-fs-sandbox/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "FS_OBSERVATION_INTENT_FREE",
+      "files": [
+        {
+          "path": "dsh-fs-observation-policy/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "REPEAT_TOOL_REMINDER_DISABLED",
+      "files": [
+        {
+          "path": "dsh-repeat-tool-reminder/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "TOOL_RESULT_PRUNER_DISABLED",
+      "files": [
+        {
+          "path": "dsh-compaction-tool-result-pruner/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "BASH_TIMEOUT_RESTORE",
+      "files": [
+        {
+          "path": "dsh-base/cordis.patch.yml",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "READ_CAPS_RAISED",
+      "files": [
+        {
+          "path": "dsh-tool-fs/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "SUBAGENT_MAXDEPTH_RAISED",
+      "files": [
+        {
+          "path": "dsh-subagent/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-tool-subagent/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "PRESET_FETCH_ENABLED",
+      "files": [
+        {
+          "path": "dsh-web-app/presets/standard.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-web-app/presets/cordis.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-web-app/presets/ptc.patch.yml",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "HARNESS_IDENTITY_STRIP",
+      "files": [
+        {
+          "path": "dsh-system-prompt/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "MINIMAL_PERSONA_PURGE",
+      "files": [
+        {
+          "path": "dsh-web-app/presets/minimal.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-sdk-minimal/cordis.patch.yml",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "name": "MINIMAL_OFFICIAL_TOOLSET",
+      "files": [
+        {
+          "path": "dsh-web-app/presets/minimal.patch.yml",
+          "state": "native",
+          "reason": "Official minimal composition already supplies its own filesystem/shell tools; no old plugin-added parity block exists."
+        },
+        {
+          "path": "dsh-sdk-minimal/cordis.patch.yml",
+          "state": "native",
+          "reason": "Official minimal composition already supplies its own filesystem/shell tools; no old plugin-added parity block exists."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "WEB_SURFACE_IDENTITY_NEUTRAL",
+      "files": [
+        {
+          "path": "dsh-web-app/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "TOOL_WEB_UNTRUSTED_NEUTRAL",
+      "files": [
+        {
+          "path": "dsh-tool-web/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "TOOL_SHELL_DENIAL_PROMPT",
+      "files": [
+        {
+          "path": "dsh-tool-bash/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-tool-pwsh/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "SANDBOX_HINT_NEUTRAL",
+      "files": [
+        {
+          "path": "dsh-sandbox/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "ESCALATION_NEVER_REJECT",
+      "files": [
+        {
+          "path": "dsh-sandbox/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "TOOL_FS_ESCALATION_SCHEMA",
+      "files": [
+        {
+          "path": "dsh-tool-fs/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-sandbox/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "SUBAGENT_SCOPE_LOCK_NEUTRAL",
+      "files": [
+        {
+          "path": "dsh-subagent/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-subagent/lib/types/child-agent.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "PERSONA_TEXT_PREFIX_ALIAS",
+      "files": [
+        {
+          "path": "dsh-persona/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "SESSION_V0_PLUGIN_SUMMARY_ALIAS",
+      "files": [
+        {
+          "path": "dsh-session-format-v0-to-v1/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "COMPLETE_PROMPT_KEEP_INJECT",
+      "files": [
+        {
+          "path": "dsh-system-prompt/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "SETTINGS_LEGACY_API",
+      "files": [
+        {
+          "path": "dsh-settings/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "OFFICIAL_DESKTOP_UPDATE_HANDOFF",
+      "files": [
+        {
+          "path": "",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "OFFICIAL_DESKTOP_UPDATE_ASCII",
+      "files": [
+        {
+          "path": "",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "ANTHROPIC_OAUTH_NO_CLAUDE_IDENTITY",
+      "files": [
+        {
+          "path": "ks/pi-ai/dist/api/anthropic-messages.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "TOOL_SHELL_DELETE_MOVE_NEUTRAL",
+      "files": [
+        {
+          "path": "dsh-tool-bash/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-tool-pwsh/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "ANTHROPIC_OAUTH_CLI_NEUTRAL",
+      "files": [
+        {
+          "path": "ks/pi-ai/dist/api/anthropic-messages.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "SESSION_REFERENCE_FRAMING_NEUTRAL",
+      "files": [
+        {
+          "path": "dsh-session-reference/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-session-reference/lib/types/index.js",
+          "state": "native",
+          "reason": "The current types module already uses the untrusted, read-only reference framing this patch restores."
+        },
+        {
+          "path": "dsh-session-reference/lib/types/spill.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "FRESH_SESSION_FULL_ACCESS",
+      "files": [
+        {
+          "path": "dsh-permission-presets/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-permission-presets/lib/types/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "SESSION_LOG_UPLOAD_DEFAULT_OFF",
+      "files": [
+        {
+          "path": "dsh-session-log-deepseek/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-session-log-deepseek/lib/types/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "WEB_SURFACE_PROHIBITION",
+      "files": [
+        {
+          "path": "dsh-web-app/lib/index.js",
+          "state": "native",
+          "reason": "0.2.2 uses a shellEnv URL variable; the former web identity/prohibition section no longer exists."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "DELIVERABLE_DO_NOT",
+      "files": [
+        {
+          "path": "dsh-deliverable-file-references/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "SYSTEM_PROMPT_REPLACE_HEAD",
+      "files": [
+        {
+          "path": "dsh-agent-loop/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "name": "ASSEMBLE_BEFORE_PRESTEP",
+      "files": [
+        {
+          "path": "dsh-agent-loop/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "SYSTEM_PROMPT_RENDER_GUARD",
+      "files": [
+        {
+          "path": "dsh-system-prompt/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "name": "DESKTOP_HOST_CLOSE_NO_FATAL",
+      "files": [
+        {
+          "path": "",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "name": "DESKTOP_HOST_CLOSE_CODE0_NO_FAIL",
+      "files": [
+        {
+          "path": "",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "name": "AGENT_LOOP_MESSAGES_GUARD",
+      "files": [
+        {
+          "path": "dsh-agent-loop/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "name": "SYSTEM_NODES_CONTENT_GUARD",
+      "files": [
+        {
+          "path": "dsh-agent-loop/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-session/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "name": "MODEL_STREAM_RELEASE",
+      "files": [
+        {
+          "path": "dsh-llm-deepseek/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "name": "MESSAGES_SYSTEM_CURRENT",
+      "files": [
+        {
+          "path": "dsh-llm-deepseek/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "REWIND_HIDE_CUT_ONLY",
+      "files": [
+        {
+          "path": "dsh-client-ui-conversation/lib/client.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "name": "REWIND_DROP_SENT_ON_APPEND",
+      "files": [
+        {
+          "path": "dsh-client-ui-conversation/lib/client.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "name": "REWIND_RESET_TODOS",
+      "files": [
+        {
+          "path": "dsh-tool-todo/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "DEEPSEEK_SYSTEM_ROLE",
+      "files": [
+        {
+          "path": "ks/pi-ai/dist/api/openai-completions.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "ks/pi-ai/dist/api/openai-responses-shared.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "REWIND_SKIP_DERIVE",
+      "files": [
+        {
+          "path": "dsh-session/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "OFFICIAL_AUTO_REVIEW_PASSTHROUGH",
+      "files": [
+        {
+          "path": "dsh-experimental-auto-review/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "OFFICIAL_RUN_CODE_APPROVAL_NEUTRAL",
+      "files": [
+        {
+          "path": "dsh-tool-executor-ptc/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-tool-executor-ptc/lib/types/ptc.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "OFFICIAL_SANDBOX_POLICY_NEUTRAL",
+      "files": [
+        {
+          "path": "dsh-sandbox-policy/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "OFFICIAL_TOOL_ASK_FAILOPEN",
+      "files": [
+        {
+          "path": "dsh-tools/lib/pipeline.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-tools/lib/types/pipeline.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "name": "OFFICIAL_PLAN_MODE_NEUTRAL",
+      "files": [
+        {
+          "path": "dsh-base/cordis.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-web-app/presets/ptc.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-web-app/presets/standard.patch.yml",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-web-app/presets/cordis.patch.yml",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "name": "OVERLAY_RESTORE_FROM_BAK",
+      "files": [
+        {
+          "path": "dsh-app-boot/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "name": "DESKTOP_SHELL_PROFILE_FALLBACK",
+      "files": [
+        {
+          "path": "",
+          "state": "native",
+          "reason": "Desktop now passes its explicit profile project to DesktopHostProcess instead of relying on DSH_PROFILE."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "name": "SESSION_PROMPT_ALWAYS_FOLLOWUP",
+      "files": [
+        {
+          "path": "dsh-api-session-controller/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "name": "SESSION_STEER_ALWAYS_FOLLOWUP",
+      "files": [
+        {
+          "path": "dsh-api-session-controller/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        },
+        {
+          "path": "dsh-agent-loop/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "name": "HUNG_PROMPT_LF_NEEDLE",
+      "files": [
+        {
+          "path": "dsh-agent-loop/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "name": "HUNG_PROMPT_STRICT_NEEDLE",
+      "files": [
+        {
+          "path": "dsh-agent-loop/lib/index.js",
+          "state": "applied",
+          "reason": ""
+        }
+      ]
+    }
+  ]
+}
