@@ -1,0 +1,64 @@
+{
+  "version": "1.1.71",
+  "hostVersion": "0.2.2-rc.5",
+  "sourceArchive": "/Users/camen/Downloads/dsh-purge-master.zip",
+  "sourceSHA256": "197816e3d6e4f5938152b526051338019798c31ab62afdfe10578bdcaa362641",
+  "fix": "Only emit cwd template if the host registers cwd; leave personaSuffix empty by default.",
+  "profileBackup": "/Users/camen/.dsh/profiles/desktop/.dsh-purge-reinstall-backup-20261203",
+  "completePromptFix": {
+    "hostVersion": "0.2.2-rc.5",
+    "patchId": 40,
+    "verified": "15 regression tests; 4 real-host assembly/render cases",
+    "hostApply": "applied"
+  },
+  "restartFix": {
+    "physicalAsarFs": true,
+    "archiveBackup": "/Applications/DeepSeek Harness.app/Contents/Resources/app.asar.bak"
+  },
+  "verifiedAt": "2026-12-03T01:21:59.362Z",
+  "verification": {
+    "hostWritten": true,
+    "pending": [],
+    "sealed": false,
+    "chat": "重装验证通过",
+    "tool": "bash printf -> DSH_PURGE_TOOL_OK"
+  },
+  "fullCompatibility": {
+    "hostVersion": "0.2.2-rc.5",
+    "backup": "/Users/camen/.dsh/profiles/desktop/.dsh-purge-full-compat-backup-2026-12-03T01-51-38-533Z",
+    "unitTests": 21,
+    "hostIntegrationChecks": 8,
+    "state": "applied-and-verified",
+    "verifiedAt": "2026-12-03T01:57:13.966Z",
+    "counts": {
+      "applied": 72,
+      "na": 7,
+      "native": 3
+    },
+    "display": {
+      "applied": 62,
+      "native": 3,
+      "pending": 0,
+      "unmatched": 0,
+      "skipped": 0,
+      "total": 65,
+      "ready": 65
+    },
+    "remainingRewrites": [],
+    "promptIntegrationCases": 4,
+    "liveVerification": "new conversation, real bash execution, rewind only last turn, draft recovery and resume; full processed prompt present in recorded system message"
+  },
+  "completionGuard": {
+    "state": "installed-restarted-and-verified",
+    "backup": "/Users/camen/.dsh/profiles/desktop/.dsh-purge-completion-backup-20261203T021308Z",
+    "unitTests": 34,
+    "hostTurnChecks": 4,
+    "maxRetries": 2,
+    "installedAt": "2026-12-03T02:13:08.302013+00:00",
+    "hostEventChecks": 1,
+    "liveTests": 2,
+    "liveRecoveryTriggered": false,
+    "verifiedAt": "2026-12-03T02:18:15.115530+00:00",
+    "report": "/Users/camen/camen/deepseek/dsh-purge/EXECUTION-STALL-REPAIR.md"
+  }
+}
